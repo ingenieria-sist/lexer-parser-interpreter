@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lexer.LexerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-08-08T15:15:56.516Z" hostname="MacBook-Air-de-pilar.local" time="0.017">
+  <properties/>
+  <testcase name="ejemplo_consiga_1()" classname="lexer.LexerTest" time="0.008"/>
+  <testcase name="longest_match_identificador_no_keyword()" classname="lexer.LexerTest" time="0.001"/>
+  <testcase name="simbolo_desconocido_tira_lexerexception()" classname="lexer.LexerTest" time="0.001"/>
+  <testcase name="let_con_string()" classname="lexer.LexerTest" time="0.001"/>
+  <testcase name="trivia_comentarios_y_espacios()" classname="lexer.LexerTest" time="0.001"/>
+  <testcase name="string_con_comillas_simples()" classname="lexer.LexerTest" time="0.0"/>
+  <testcase name="asignaciones_y_numeros_enteros_y_decimales()" classname="lexer.LexerTest" time="0.0"/>
+  <testcase name="expresion_con_parentesis_y_operadores()" classname="lexer.LexerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
